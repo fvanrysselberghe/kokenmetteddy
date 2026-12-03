@@ -1,0 +1,192 @@
+%----------------------------------------------------------------------------------------
+%  Print version of "Koken met Teddy"
+%----------------------------------------------------------------------------------------
+%
+%   Version:     1.1.0
+%   Date:        30 November, 2026
+%   Author:      Filip Van Rysselberghe
+%   GitHub:      @fvanrysselberghe
+%   License:     CC BY-NC-SA 4.0
+%
+%   Collection of recipes tailored to the Varimix Bear Teddy (and Belgian Ingredients)
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[
+	a4paper, % Paper size, use 'a4paper' for A4 or 'letterpaper' for US letter (you may want to adjust margins afterwards)
+	10pt, % Default font size, available sizes are: 8pt, 9pt, 10pt, 11pt, 12pt, 14pt, 17pt and 20pt
+	twoside,
+	bleed=debug
+]{CookBook}
+
+\setbleedvalue{0.5in}
+\setguttermargin{0.5in}
+\setbleedimageratio{0.3}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	COVER PAGE
+%----------------------------------------------------------------------------------------
+
+\makecoverpage{
+	title={Koken met Teddy},
+	subtitle={Recepten voor de Bear Teddy},
+	author={Filip Van Rysselberghe},
+	titlefontsize={\fontsize{36pt}{38pt}},
+	subtitlefontsize={\fontsize{24pt}{26pt}},
+	image={./images/book/cover.jpg},
+	opacity={0.6},
+	bgcolor={darkgrey},
+	textcolor={white},
+	shadowoffset={0.05cm}
+}
+
+%----------------------------------------------------------------------------------------
+%	PREFACE
+%----------------------------------------------------------------------------------------
+
+\makeprefacepage{
+	title={Inleiding},
+	text={Daar staat hij dan te blinken op je aanrecht: de Varimixer Bear Teddy. Dan komt de vraag: wat gaan we vandaag maken.\newline
+
+			Blabla...inspiratie.\newline
+
+			Op naar heerlijke geuren met hemelse smaken!},
+	layout={single},
+	image={./images/book/preface.jpg}
+}
+
+%----------------------------------------------------------------------------------------
+%	TABLE OF CONTENTS
+%----------------------------------------------------------------------------------------
+
+\maketoc
+
+%----------------------------------------------------------------------------------------
+%	Straight breads
+%----------------------------------------------------------------------------------------
+
+\makechapterpage{
+	title={Gewoon brood},
+	bgcolor={paleorange},
+	image={./images/book/bread.jpg},
+	layout={right}
+}
+
+
+%----------------------------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	Traag Brood - Campus
+%----------------------------------------------------------------------------------------
+
+\makeimagepage{
+	image={./images/recipes/campus.jpg},
+	caption = {Campus}
+}
+
+\recipe{%
+	title = {Campus},
+	indexes = {Campus, zonnebloempitten, rogge},
+	description = {Lekker licht brood met nootachtige smaak},
+	serves = {4},
+	preptime = {30 mins},
+	cookingtime = {35 mins},
+	equipment = {2 broodvormen},
+	ingredients = {
+			\ingredientsection{Voordeeg}
+			\ingredient{bloem}[600][gram]
+			\ingredient{water}[600][gram]
+			\ingredient{verse gist}[1][gram]
+			
+			\ingredientsection{Hoofddeeg}
+			\ingredient{bloem}[55][gram]
+			\ingredient{rogge}[50][gram]
+			\ingredient{water}[120][gram][lauw]
+			\ingredient{verse gist}[16][gram]
+			\ingredient{zout}[24][gram]
+			\ingredient{pompoenpitten}[140][gram]
+			\ingredient{lijnzaak}[60][gram]
+			
+		},
+	instructions ={
+			\instructionsection{Voordeeg}
+			\instruction{Maak een Poolish: een papje van bloem, water en gist.}
+			\instruction{Laat de Poolish bij kamertemperatuur rijzen. 8 - 12u. Een goede Poolish zit vol activiteit die je herkent aan een oppervlakte vol met bubbles. }
+			
+			\instructionsection{Hoofddeeg}
+			\instruction{Meng bloem, rogge, pompoenpitten, lijnzaad, water en poolish kort op lage snelheid. Kneden komt later.}
+			\instruction{Laat 30min rusten in de afgedekte kom.}
+			\instruction{Voeg gist en zout toe.}
+			\instruction{Kneed het deeg gedurende 5 minuten. Op het einde willen we een deeg dat wat lijkt op kauwgom of kaas. Als je aan een stukje trekt, krijg je een lange draad die langzaam breekt.}
+
+			\instructionsection{Voorrijs}
+			\instruction{Laat het deeg 30 min rijzen. Een afgesloten gastronorm or emmer werken perfect.}
+			\instruction{Neem 1 kant van het deeg op en plooi het over de rest. Herhaal die met de vier andere kanten.}
+			\instruction{Laat het deeg terug 30 min rijzen. }
+			\instruction{Vouw het deeg terug 4 maal.}
+			\instruction{Laat het deeg een laatste keer 30 min rijzen.}
+
+			\instructionsection{Narijs}
+			\instruction{Verdeel het deeg in 2 porties.}
+			\instruction{Laat de twee porties op een bolletje een tiental minuutjes rusten. Je kan ondertussen je bakvormen opsnorren en invetten.}
+			\instruction{Vorm je brood}
+			\instruction{Laat 1u rijzen}
+			
+			\instructionsection{Bakken}
+			\instruction{Zet de oven op 225 graden Celsius (onder- en bovenwarmte).}
+			\instruction{Maak met een vil over de lengte van je brood. Je wil net onder het deegoppervlak zitten.}
+			\instruction{Schuif je brood in de oven en bak gedurende 45 min. Je brood is zeker klaar als de onderkant hol klinkt.}
+		}
+}
+
+
+
+
+%----------------------------------------------------------------------------------------------------------
+
+\clearpage
+
+%----------------------------------------------------------------------------------------
+%	INDEX
+%----------------------------------------------------------------------------------------
+
+\printindex
+
+%----------------------------------------------------------------------------------------
+%	BACK COVER
+%----------------------------------------------------------------------------------------
+
+\makebackcoverpage{
+	topcontent={
+			{\fontsize{24pt}{28pt}\sourcesanspro\bfseries\selectfont\color{white}\MakeUppercase{About This Book}}\par
+			\vspace{0.02\textheight}
+			This cookbook represents a collection of cherished recipes passed down through generations, each one telling a story of family gatherings, holiday celebrations, and everyday moments made special by the food we share. From simple comfort foods to elaborate feasts, these recipes have been tested, refined, and perfected over countless meals.\newline\newline
+			Whether you're a seasoned cook or just beginning your culinary journey, we hope these recipes bring joy, inspiration, and delicious results to your kitchen.
+		},
+	image={./images/book/back-cover.jpg},
+	imageopacity={0.8},
+	imageposition={right},
+	columnratio={0.5,0.5},
+	verticalsplit={0.5},
+	bottomcontent={
+			\textbf{From Our Kitchen to Yours:}\par
+			\vspace{0.01\textheight}
+			Start your morning right with our fluffy \textbf{Banana Pancakes}—a family favorite that's both simple and satisfying. For a special weekend treat, you simply must try our \textbf{Classic French Toast}, golden and perfectly crisp.\newline\newline
+			When it comes to main courses, our \textbf{Spaghetti Bolognese} has been a Sunday dinner tradition for decades, while the \textbf{Lemon Herb Grilled Salmon} brings elegance to any weeknight meal. And don't miss our family's favorite dessert—the \textbf{Classic Tiramisu} that has graced countless celebrations and always leaves guests asking for the recipe.\newline\newline
+			\textit{Each recipe includes detailed instructions, ingredient lists, and helpful tips to ensure your success in the kitchen.}
+		},
+	isbn={978-0-123456-78-9},
+	publisher={Published by Your Publisher Name},
+	copyright={© 2025 All rights reserved.},
+	textcolor={white},
+	bgcolor={darkgrey},
+	divider={true},
+	barcodeplaceholder={true}
+}
+
+\end{document}
